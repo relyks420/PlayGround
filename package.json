@@ -1,1 +1,1 @@
-{"scripts":{"start":"npx serve -l 3002 ."},"dependencies":{"serve":"^14.2.4"}}
+{"name":"spirit-garden","version":"1.0.0","private":true,"scripts":{"build":"node -e \"const fs=require('node:fs');fs.mkdirSync('dist',{recursive:true});fs.copyFileSync('index.html','dist/index.html')\"","start":"serve -l ${PORT:-3000} dist"},"dependencies":{"serve":"^14.2.4"}}
